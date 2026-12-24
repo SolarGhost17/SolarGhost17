@@ -1,16 +1,13 @@
-## Hi there 👋
+# Morning, I'm SolarGhost17 🎸
 
-<!--
-**SolarGhost17/SolarGhost17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · Lua
 
-Here are some ideas to get you started:
+**Spoken languages:** Speaks Korean, Thai & a bit of Croatian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**When I'm not coding:** Enjoys digital art and plants. Usually outside when the weather cooperates.
+
+**Who am I:** QA engineer · Lua.
+
+**What I'm up to:** Building a notes app; Around Bordeaux France; Exploring self-hosting.
+
+**On my radar:** CSS, web performance and Linux
